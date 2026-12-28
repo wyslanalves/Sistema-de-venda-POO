@@ -1,30 +1,37 @@
 package br.com.sistemadevenda.entity;
 
-import java.math.BigDecimal;
-
 public class Produto {
 
 	private String nome;
 	private int quantidade;
-	private BigDecimal valor;
+	private double valor;
 	
-	public Produto(String nome, int quantidade, BigDecimal valor) {
+	public Produto(String nome, int quantidade, double valor) {
 		this.nome = nome;
 		this.quantidade = quantidade;
 		this.valor = valor;
 	}
 
-	public BigDecimal getValor() {
+	public double getValor() {
 		return valor;
 	}
 
 	public int getQuantidade() {
 		return quantidade;
 	}
-	
-	public BigDecimal subtotal() {
-		return valor.multiply(BigDecimal.valueOf(quantidade));
+	public void setQuantidade(int quantidade) {
+	    this.quantidade = quantidade;
 	}
+
+	public String getNome() {
+		return nome;
+	}
+
+	public void setValor(double valor) {
+		this.valor = valor;
+	}	
+	
+	
 	
 	
 }
