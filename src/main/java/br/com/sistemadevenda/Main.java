@@ -139,6 +139,7 @@ public class Main {
                             System.out.println("Cliente inválido!");
                         } else {
                             Cliente clienteVenda = clientes.get(numCliente - 1);
+                            Pedido pedido = new Pedido(clienteVenda, itens);
                             String maisProdutos;
 
                             do {
@@ -172,19 +173,28 @@ public class Main {
                                 System.out.println("2 - Visualizar compra");
                                 System.out.print("Escolha uma opção: ");
                                 maisProdutos = scanner.nextLine();
+
+                                if (!maisProdutos.equals("1") && !itens.isEmpty()) {
+                                    System.out.println();
+                                    System.out.println("====================================");
+                                    System.out.println("  RESUMO DA COMPRA");
+                                    System.out.println("====================================");
+                                    pedido.listarItens();
+
+                                    do {
+                                        System.out.println();
+                                        System.out.println("1 - Continuar selecionando");
+                                        System.out.println("2 - Escolher forma de pagamento");
+                                        System.out.print("Escolha uma opção: ");
+                                        maisProdutos = scanner.nextLine();
+                                    } while (!maisProdutos.equals("1") && !maisProdutos.equals("2"));
+                                }
                             } while (maisProdutos.equals("1"));
 
                             System.out.println();
                             if (itens.isEmpty()) {
                                 System.out.println("Nenhum produto selecionado. Venda cancelada.");
                             } else {
-                            	Pedido pedido = new Pedido(clienteVenda, itens);
-
-                                System.out.println("====================================");
-                                System.out.println("  RESUMO DA COMPRA");
-                                System.out.println("====================================");
-                                pedido.listarItens();
-
                                 boolean pago = false;
                                 while (!pago) {
                                     System.out.println();

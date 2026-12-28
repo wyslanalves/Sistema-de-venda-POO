@@ -13,7 +13,8 @@ Sistema de vendas no console, feito em Java puro para praticar Programação Ori
 - Cadastro e listagem de produtos, com quantidade em estoque e valor
 - Venda com vários produtos no mesmo pedido
 - Verificação e baixa do estoque a cada produto adicionado
-- Resumo da compra com o subtotal de cada item e o total do pedido
+- Resumo da compra com o subtotal de cada item, o desconto e o total a pagar, com a opção de continuar selecionando produtos
+- Desconto de 5% em compras acima de R$ 100 e abaixo de R$ 300, e de 10% a partir de R$ 300
 - Pagamento por PIX, cartão (com parcelas) ou dinheiro (com troco)
 - Valores com vírgula ou ponto (`250,00` ou `250.00`)
 
@@ -39,7 +40,7 @@ src/main/java/br/com/sistemadevenda
     ├── Cliente.java           # Nome do cliente
     ├── Produto.java           # Nome, quantidade em estoque e valor
     ├── ItemPedido.java        # Produto, quantidade vendida e subtotal
-    ├── Pedido.java            # Cliente, itens, total e pagamento
+    ├── Pedido.java            # Cliente, itens, total, desconto e pagamento
     ├── FormaDePagamento.java  # Interface com o método pagar
     ├── PIX.java               # Pagamento com chave PIX
     ├── Cartao.java            # Pagamento parcelado
