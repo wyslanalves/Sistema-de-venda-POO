@@ -70,6 +70,10 @@ Consegui montar o menu principal, o cadastro de clientes e o cadastro de produto
 
 A estrutura das classes `Cliente`, `Produto`, `ItemPedido` e `Pedido` eu consegui fazer.
 
+## ⏱️ Tempo de trabalho
+
+**6 horas**
+
 ## Autor
 
 Feito por [Wyslan Alves](https://github.com/wyslanalves).
