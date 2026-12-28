@@ -72,7 +72,7 @@ A estrutura das classes `Cliente`, `Produto`, `ItemPedido` e `Pedido` eu consegu
 
 ## ⏱️ Tempo de trabalho
 
-**6 horas**
+**7 horas**
 
 ## Autor
 
